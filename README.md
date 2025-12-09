@@ -124,7 +124,6 @@ Perfect for:
 * Debug logs
 
 ---
-
 ## 🚀 Getting Started
 
 ### Prerequisites
@@ -134,13 +133,52 @@ Perfect for:
 * Gemini API Key
 * E-Dentist Stage/Prod API (endpoints)
 
-### Installation
+---
+
+## 📥 Installation & Setup (Updated)
+
+### 1️⃣ Clone the repository
 
 ```bash
 git clone https://github.com/arabaya3/E-Dentist.git
-cd E-Dentist_realtime
+cd E-din-main
 npm install
 ```
+
+---
+
+## 2️⃣Generate Prisma Client
+⚠️ **Important:**
+The  Prisma  inside `server/`
+```bash
+npx prisma generate
+```
+
+---
+
+## 3️⃣Build the Backend and run
+
+⚠️ **Important:**
+The backend & Prisma client live inside `mcp-server/`,
+so installation must happen **inside this folder**, not the root.
+
+```bash
+cd mcp-server
+npm run build:mcp
+node dist/index.js
+```
+
+---
+
+## 4️⃣ Build the Frontend
+
+```bash
+cd ../     # go back to project root
+npm run build
+npm start
+```
+
+---
 
 ### Environment Variables
 
